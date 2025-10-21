@@ -1,0 +1,22 @@
+<h1>Export Import</h1>
+
+<section>
+    <h4>ESModule vs Commonjs</h4>
+    <p>These are two different ways to Export and Import code.</p>
+    <p>ESModule is the more modern format. You only need the "import" syntax to import functions, const, files:</p>
+    <pre><code>import { readPage, constructPage } from './templatingEngine.js';</code></pre>
+
+    <p>CommonJS is the older format to export and import. You use require() to import:</p>
+    <pre><code>const { add } = require('./templatingEngine.js');</code></pre>
+
+    <p>ESModule also requires you to have "type": "module" in the package.json file for it to run.</p>
+
+    <p>When exportin they also work differently. when using ESModules you just have to type export or export default infront of the fx. function, const.</p>
+    <pre><code>export function minus(a,b){
+    return a -b
+} </code></pre>
+
+    <p>Whereas when using CommonJS you do it after it's already defined:</p>
+    <pre><code>module.exports = {minus}; </code></pre>
+</section>
+

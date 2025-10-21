@@ -1,0 +1,85 @@
+<script type="module">
+    import {
+        showShoppingCartForEach,
+        calculateMemberDiscountsMap,
+        filterAdultsFilter,
+        calculateAverageReduce,
+        findLongMovieFind,
+        findFoodIndexOf
+    } from "/pages/loop_methods/loop_methods.js";
+
+    // Call functions on page load or attach to buttons
+    showShoppingCartForEach();
+    calculateMemberDiscountsMap();
+    filterAdultsFilter();
+    calculateAverageReduce();
+    findLongMovieFind();
+    findFoodIndexOf();
+</script>
+<h1>Loop Methods </h1>
+    <p>Looping in javascript it's more common to use the built-in array methods such as forEach, map, reduce, filter instead of the more commonly used "for" loops. While "for" loops are more common in other languages, theyare used in JavaScript aswell, but mostly for counting.</p>
+
+<section>
+    <h2>.forEach</h2>
+    <p>The forEach method loops through the whole array, and while it loops through it does not create a new array. One of it's uses is logging</p>
+    <h4>Code:</h4>
+    <pre><code id="forEachCode" class="language-js"></code> </pre>
+
+    <h4>Output:</h4>
+    <pre id="forEachOutput"></pre>
+</section>
+
+<section>
+    <h2>.map</h2>
+    <p>The map method creates a new array by using a function on each element in the array. It's used to transform data without modifying the original.</p>
+    <h4>Code:</h4>
+    <pre><code id="mapCode" class="language-js"></code> </pre>
+
+    <h4>Output:</h4>
+    <pre id="mapOutput"></pre>
+</section>
+
+<section>
+    <h2>.filter</h2>
+    <p>The filter method returns a new array containing only the elements that pass a given condition. It's useful for selecting a subset of data based on criteria.</p>
+    <h4>Code:</h4>
+    <pre><code id="filterCode" class="language-js"></code> </pre>
+
+    <h4>Output:</h4>
+    <pre id="filterOutput"></pre>
+</section>
+
+<section>
+    <h2>.reduce</h2>
+    <p>The reduce method combines all elements of an array into a single value. It's commonly used to find averages or to sum values</p>
+    <h4>Code:</h4>
+    <pre><code id="reduceCode" class="language-js"></code> </pre>
+
+    <h4>Output:</h4>
+    <pre id="reduceOutput"></pre>
+</section>
+
+<section>
+    <h2>.find</h2>
+    <p>The find method is used to finds the first element in the array that matches your provided condition.</p>
+    <h4>Code:</h4>
+    <pre><code id="findCode" class="language-js"></code> </pre>
+
+    <h4>Output:</h4>
+    <pre id="findOutput"></pre>
+</section>
+
+<section>
+    <h2>.indexOf</h2>
+    <p>The indexOf method is used to find the first position of the specific element you are looking for.</p>
+    <h4>Code:</h4>
+    <pre><code id="indexOfCode" class="language-js"></code> </pre>
+
+    <h4>Output:</h4>
+    <pre id="indexOutput"></pre>
+</section>
+
+
+
+
+

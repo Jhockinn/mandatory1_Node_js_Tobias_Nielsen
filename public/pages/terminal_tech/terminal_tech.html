@@ -1,0 +1,91 @@
+<h1>Commands and Techniques</h1>
+
+<h2>Express</h2>
+<p>Express is a web framwork used for Node.js, and it helps with building server-side applications using Javascript. </p>
+<p>It helps with defining URL paths and what happens when you visit them.</p>
+<p>It's up to the user self to define and choose the structure they wanna use.</p>
+<section>
+    <h4>Install Express and set up</h4>
+    <p>Before installing Express to the Node.js project it's needed to initialize the project first.</p>
+    <pre><code>npm init</code></pre>
+
+    <p>To install Express to the Node.js project, i run the following command in the terminal:</p>
+    <pre><code>npm install express</code></pre>
+</section>
+
+
+<section>
+    <h2>Git Commands</h2>
+    <h4>Commit and Push to Git</h4>
+    <p>To save changes and upload them to a remote Git repository, the following commands is used in the terminal:</p>
+
+    <h4>Initializing Git to the project:</h4>
+    <pre><code>git init</code></pre>
+    <p>This initializes the local project to git.</p>
+
+    <h4>Connect to a remote repository:</h4>
+    <pre><code>git remote add origin https://github.com/your-username/your-repo-name.git</code></pre>
+    <p>This links the local project to a GitHub repository.</p>
+
+    <h4>Stage your changes:</h4>
+    <pre><code>git add -A</code></pre>
+
+    <h4>Commit with a message:</h4>
+    <pre><code>git commit -m "Your commit message here"</code></pre>
+
+    <h4>Push to the remote repository:</h4>
+    <pre><code>git push -u origin main</code></pre>
+</section>
+
+
+<section>
+    <h2>Client-Side vs Server-Side</h2>
+    <p>Client-side the code runs in the user's browser. Some of its upsides are that it's fast, But it's not that secure since both the code and data can easily be exposed</p>
+    <p>Server-side code runs on the web browser, so while it's slower than Client-side due to requests, it's much safer in terms of data and the programmers code since its hidden from the user.</p>
+    <p>But it's often a combination of both that is used, And Server-side-rendering is also built on a hybrid approach</p>
+</section>
+
+<section>
+    <h2>Nodemon</h2>
+    <p>Nodemon is used to auto-restart your server while working on it. Its default behavior is that when you make changes in files like JSON, MJS or JS it will auto-restart. This feature is mostly used in development and not when the product is released.</p>
+    <p>It's quite easy to change which files makes it auto-restarts. All it takes is creating a <code>nodemon.json</code> file, and inside the curly braces you can type the files that makes it auto-restart like so: <code> "ext":"js, json, html, css"</code></p>
+    <p>To install nodemon, type in the terminal</p>
+    <pre><code>npm install --save-dev nodemon</code></pre>
+    <p>Running nodemon in the terminal is with this command:</p>
+    <pre><code>nodemon index.js</code></pre>
+</section>
+
+<section>
+    <h2>Reading Files</h2>
+    <p>Reading files in Node.js, you can have access to the content in specific files, such as JSON and HTML.</p>
+    <p>It also helps with declutting the main files, making it alot cleaner to look at.</p>
+    <pre><code>
+        import fs from 'fs';
+        export const frontpagePage = constructPage(
+        readPage("./public/pages/frontend/index.html").toString, 
+            {
+            tabTitle: "Node.js Docs"
+            }
+        );
+    </code></pre>
+    <p>Instead of having them all like this: </p>
+    <pre><code>
+    app.get("/", (req, res) => {
+    res.sendFile(path.resolve('public/pages/frontend/index.html'));
+    });
+</code> </pre>
+</section>
+
+<section>
+    <h2>Scripts</h2>
+    <p>Scripts allows us the use of custom commands, instead of predefined ones. All it takes is to type in the <code>package.json</code> file:</p>
+    <pre><code>
+        {
+            "scripts": {
+                "start": "node app.js",
+                "dev": "nodemon app.js"
+            }
+        }
+    </code></pre>
+    <p>So here if i type in my terminal <code>npm start</code> it will run the command <code>node app.js</code></p>
+</section>

@@ -1,0 +1,32 @@
+<h1>Welcome to Fullstack Node.js documentantion</h1>
+
+<h4>This contains what i have learned from the first half of this course. </h4>
+<h4>This consists of subpages from each of the areas we have covered, with notes and code snippets from the subjects.</h4>
+
+<section>
+  <h2>Const vs Let</h2>
+  <p>Const is the primary way to declare variables in JavaScript and in most cases creates constant variables. The cases where it's not constant are when it's used as an object.</p>
+  <pre><code>
+  const user = { name: "Tobias" };
+  user.name = "Alex";
+  </code></pre>
+  <p>It's also possible to change an array, allowing you to push something into the array. But it's not allowed to reassign the array itself. So you can still change the value in some cases.</p>
+
+  <p>Let is used when you know you want to change the value, e.g. in loops</p>
+</section>
+
+<section>
+  <h2>URL anatomy</h2>
+  <p>An URL is setup with different parts</p>
+
+  <pre><code>https://example.com/products?id=42&sort=price</code></pre>
+
+  <ul>
+    <li><strong>Protocol:</strong> <code>https://</code> — defines how data is transferred</li>
+    <li><strong>Domain:</strong> <code>example.com</code> — the server you're contacting</li>
+    <li><strong>Path:</strong> <code>/products</code> — the specific resource or route</li>
+    <li><strong>Query string:</strong> <code>?id=42&sort=price</code> — extra data sent to the server</li>
+    <li><strong>Path variable:</strong> <code>/search/1</code> — a variable in the URL that can represent ID, username or other values.</li>
+  </ul>
+
+</section>
